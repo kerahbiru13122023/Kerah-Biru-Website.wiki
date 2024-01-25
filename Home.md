@@ -1,0 +1,3 @@
+Welcome to the Kerah-Biru-Website wiki!
+Federasi Serikat Pekerja Kerah Biru-Serikat Pekerja Seluruh Indonesia (FSP KERAH BIRU-SPSI) berdiri pada tanggal 29 September 2022. Sebanyak 17 anggota pendiri yang dimotori oleh Royanto Purba dan Saefpuloh yang juga menjadi Ketua Umum dan Sekretaris Umum Kerah Biru. FSP KERAH BIRU-SPSI berafliasi kepada Konfederasi Serikat Pekerja Seluruh Indonesia (KSPSI) dan diterima resmi pada tanggal 18 Januari 2023. 
+Federasi Serikat Pekerja Kerah Biru memiliki ruang lingkup sektor formal dan informal. Sektor formal adalah pekerja-pekerja yang berada didalam sebuah perusahaan, sektor informal adalah pekerja-pekerja yang dikelompokkan berdasarkan jenis pekerjaannya.
